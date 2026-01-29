@@ -1,0 +1,5 @@
+bleak ~= 0.22.3
+home-assistant-bluetooth ~= 2.0.0
+xiaomi-ble ~= 1.6.0
+
+httpx ~= 0.26.0

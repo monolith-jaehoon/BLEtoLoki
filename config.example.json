@@ -1,0 +1,17 @@
+{
+  "log_level": "INFO",
+  "loki": {
+    "url": "http://localhost:3100/loki/api/v1/push"
+  },
+  "scan": {
+    "min_publish_interval_seconds": 30
+  },
+  "sensors": [
+    {
+      "mac": "58:2D:34:35:93:21",
+      "bindkey": "",
+      "place": "living",
+      "type": "LYWSDCGQ"
+    }
+  ]
+}
